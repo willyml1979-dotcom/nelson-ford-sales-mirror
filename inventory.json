@@ -1,7 +1,7 @@
 {
   "dealership": "Nelson Ford Sales",
-  "generated_at": "2026-11-18T21:17:25",
-  "vehicle_count": 152,
+  "generated_at": "2026-12-10T17:44:17",
+  "vehicle_count": 146,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -30,11 +30,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Ford Ranger 2019 for salein Nelson",
-      "vin": "1FTER4FH5KLA03395",
-      "url": "https://willyml1979-dotcom.github.io/nelson-ford-sales-mirror/used/e323dcb3fd6c.html",
+      "name": "Ford Escape 2019 for salein Nelson",
+      "vin": "1FMCU9H97KUB88046",
+      "url": "https://willyml1979-dotcom.github.io/nelson-ford-sales-mirror/used/fe05f503ebec.html",
       "condition": "used",
-      "price": 30527.0,
+      "price": 19080.0,
       "price_currency": "CAD"
     },
     {
@@ -58,15 +58,15 @@
       "vin": "1FMCU9H68LUB27134",
       "url": "https://willyml1979-dotcom.github.io/nelson-ford-sales-mirror/used/7f1b03aec5b6.html",
       "condition": "used",
-      "price": 25359.0,
+      "price": 24836.0,
       "price_currency": "CAD"
     },
     {
-      "name": "Ford F-150 Hybrid 2022 for salein Nelson",
-      "vin": "1FTFW1ED2NFC42271",
-      "url": "https://willyml1979-dotcom.github.io/nelson-ford-sales-mirror/used/4eb90600eb22.html",
+      "name": "Ford Super Duty F-350 SRW 2020 for salein Nelson",
+      "vin": "1FT8W3BT2LEE80785",
+      "url": "https://willyml1979-dotcom.github.io/nelson-ford-sales-mirror/used/531cb857da94.html",
       "condition": "used",
-      "price": 48359.0,
+      "price": 63746.0,
       "price_currency": "CAD"
     },
     {
@@ -87,10 +87,10 @@
     },
     {
       "name": "Ford F-150 2023 for salein Nelson",
-      "vin": "1FTFW1E81PKE39638",
+      "vin": "1FTEW1EP1PKE87496",
       "url": "https://willyml1979-dotcom.github.io/nelson-ford-sales-mirror/used/627a595b4a46.html",
       "condition": "used",
-      "price": 48359.0,
+      "price": 49359.0,
       "price_currency": "CAD"
     },
     {
@@ -122,7 +122,7 @@
       "vin": "1FTER4HH6RLE32827",
       "url": "https://willyml1979-dotcom.github.io/nelson-ford-sales-mirror/used/1710476de2db.html",
       "condition": "used",
-      "price": 44759.0,
+      "price": 44071.0,
       "price_currency": "CAD"
     },
     {
@@ -142,14 +142,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Ford Expedition 2025 for salein Nelson",
-      "vin": "1FMJU1RG4SEA03905",
-      "url": "https://willyml1979-dotcom.github.io/nelson-ford-sales-mirror/used/519050af8ea9.html",
-      "condition": "used",
-      "price": 95359.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Ford F-150 Hybrid 2025 for salein Nelson",
       "vin": "1FTFW7LD0SFA54849",
       "url": "https://willyml1979-dotcom.github.io/nelson-ford-sales-mirror/used/3183b6839436.html",
@@ -163,22 +155,6 @@
       "url": "https://willyml1979-dotcom.github.io/nelson-ford-sales-mirror/used/524eb82fc678.html",
       "condition": "used",
       "price": 70759.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Subaru Uncharted 2026 for salein Nelson",
-      "vin": "JTMAAAAE7TJ005891",
-      "url": "https://willyml1979-dotcom.github.io/nelson-ford-sales-mirror/used/a6116986df10.html",
-      "condition": "used",
-      "price": 43528.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Toyota Tundra 2026 for salein Nelson",
-      "vin": "5TFLA5DB4TX336507",
-      "url": "https://willyml1979-dotcom.github.io/nelson-ford-sales-mirror/used/3ddb25134550.html",
-      "condition": "used",
-      "price": 60755.0,
       "price_currency": "CAD"
     },
     {
@@ -237,6 +213,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2017 Ford F-150 Lariatin Nelson",
+      "vin": "1FTFW1EG6HFB14615",
+      "url": "https://willyml1979-dotcom.github.io/nelson-ford-sales-mirror/used/b2e196aa23e8.html",
+      "year": 2017,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "used",
+      "price": 33736.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2017 Ford Edge ",
       "vin": "2FMPK4J9XHBC34195",
       "url": "https://willyml1979-dotcom.github.io/nelson-ford-sales-mirror/new/11dc7c4947fa.html",
@@ -259,14 +246,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Ford Ranger Lariatin Nelson",
-      "vin": "1FTER4FH5KLA03395",
-      "url": "https://willyml1979-dotcom.github.io/nelson-ford-sales-mirror/used/a55cddcd23a2.html",
+      "name": "2019 Ford Escape SELin Nelson",
+      "vin": "1FMCU9H97KUB88046",
+      "url": "https://willyml1979-dotcom.github.io/nelson-ford-sales-mirror/used/eedc29a15207.html",
       "year": 2019,
       "make": "Ford",
-      "model": "Ranger",
+      "model": "Escape",
       "condition": "used",
-      "price": 30527.0,
+      "price": 19080.0,
       "price_currency": "CAD"
     },
     {
@@ -325,6 +312,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2020 Ford Super Duty F-350 SRW Lariatin Nelson",
+      "vin": "1FT8W3BT2LEE80785",
+      "url": "https://willyml1979-dotcom.github.io/nelson-ford-sales-mirror/used/3858b01f104d.html",
+      "year": 2020,
+      "make": "Ford",
+      "model": "Super Duty",
+      "condition": "used",
+      "price": 63746.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2020 Ford Transit Connect Van ",
       "vin": "NM0LS7T24L1467852",
       "url": "https://willyml1979-dotcom.github.io/nelson-ford-sales-mirror/new/40c45b8c3a84.html",
@@ -355,17 +353,6 @@
       "model": "F-150",
       "condition": "new",
       "price": 33523.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Ford F-150 Hybrid Lariat - 502A - Max Tow - FX4 PKGin Nelson",
-      "vin": "1FTFW1ED2NFC42271",
-      "url": "https://willyml1979-dotcom.github.io/nelson-ford-sales-mirror/used/f00848119b9d.html",
-      "year": 2022,
-      "make": "Ford",
-      "model": "F-150 Hybrid",
-      "condition": "used",
-      "price": 48359.0,
       "price_currency": "CAD"
     },
     {
@@ -457,17 +444,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Ford F-150 XLTin Nelson",
-      "vin": "1FTFW1E81PKE39638",
-      "url": "https://willyml1979-dotcom.github.io/nelson-ford-sales-mirror/used/8db998275a41.html",
-      "year": 2023,
-      "make": "Ford",
-      "model": "F-150",
-      "condition": "used",
-      "price": 48359.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2023 Ford Bronco ",
       "vin": "1FMDE5APXPLB96433",
       "url": "https://willyml1979-dotcom.github.io/nelson-ford-sales-mirror/new/023782dc225d.html",
@@ -552,7 +528,7 @@
       "make": "Ford",
       "model": "Ranger",
       "condition": "used",
-      "price": 44759.0,
+      "price": 44071.0,
       "price_currency": "CAD"
     },
     {
@@ -586,17 +562,6 @@
       "model": "Escape",
       "condition": "used",
       "price": 33195.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Ford Expedition Tremor 3.5L High Output EcoBoostin Nelson",
-      "vin": "1FMJU1RG4SEA03905",
-      "url": "https://willyml1979-dotcom.github.io/nelson-ford-sales-mirror/used/7673b6f7c694.html",
-      "year": 2025,
-      "make": "Ford",
-      "model": "Expedition",
-      "condition": "used",
-      "price": 95359.0,
       "price_currency": "CAD"
     },
     {
@@ -1480,17 +1445,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Uncharted Sport AWDin Nelson",
-      "vin": "JTMAAAAE7TJ005891",
-      "url": "https://willyml1979-dotcom.github.io/nelson-ford-sales-mirror/used/fdb265372a80.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Uncharted Sport AWDin Nelson",
-      "condition": "used",
-      "price": 43528.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Subaru Uncharted ",
       "vin": "JTMAAAAE7TJ005891",
       "url": "https://willyml1979-dotcom.github.io/nelson-ford-sales-mirror/new/a6116986df10.html",
@@ -1499,17 +1453,6 @@
       "model": "Uncharted",
       "condition": "new",
       "price": 49627.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Toyota Tundra SRin Nelson",
-      "vin": "5TFLA5DB4TX336507",
-      "url": "https://willyml1979-dotcom.github.io/nelson-ford-sales-mirror/used/020edad1907a.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Tundra",
-      "condition": "used",
-      "price": 60755.0,
       "price_currency": "CAD"
     },
     {
