@@ -1,7 +1,7 @@
 {
   "dealership": "Nelson Ford Sales",
-  "generated_at": "2026-12-10T17:44:17",
-  "vehicle_count": 146,
+  "generated_at": "2026-12-10T17:46:40",
+  "vehicle_count": 149,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -1258,6 +1258,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "New 2026 Ford F-150 XLT - Choose 0% or $8500 Christmas Cash!!!in Nelson",
+      "vin": "1FTFW3L51TKF47126",
+      "url": "https://willyml1979-dotcom.github.io/nelson-ford-sales-mirror/new/5765c06b1dd3.html",
+      "year": 2026,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new",
+      "price": 72910.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "New 2026 Ford F-150 Hybrid XLT - Choose 0% or $8500 Fall Cash!!!in Nelson",
       "vin": "1FTFW3LD3TFC52951",
       "url": "https://willyml1979-dotcom.github.io/nelson-ford-sales-mirror/new/19be092277be.html",
@@ -1552,6 +1563,28 @@
       "model": "Explorer",
       "condition": "new",
       "price": 55145.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Ford F-150 XLT Choose 1.99% or $6000 Christmas Cash!!!in Nelson",
+      "vin": "1FTFW3L8XVFA26475",
+      "url": "https://willyml1979-dotcom.github.io/nelson-ford-sales-mirror/new/4702b0d1172e.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new",
+      "price": 66820.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Ford F-150 XLT - Choose 1.99% or $6000 Christmas Cash!!!in Nelson",
+      "vin": "1FTFW3L81VFA33203",
+      "url": "https://willyml1979-dotcom.github.io/nelson-ford-sales-mirror/new/bb71ba0c7616.html",
+      "year": 2027,
+      "make": "Ford",
+      "model": "F-150",
+      "condition": "new",
+      "price": 64520.0,
       "price_currency": "CAD"
     }
   ]
